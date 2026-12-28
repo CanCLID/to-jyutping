@@ -202,3 +202,7 @@ Converters can be chained without affecting each other:
 
 Note that autocorrection is intentionally not included in this helper, and an error is thrown if strings like `jyt6` are passed into the function.
 Punctuation is ignored in the helper.
+
+## Acknowledgements
+
+Thank you to [canto.hk Visual Fonts](https://canto.hk/visual-fonts/) for providing Cantonese pronunciation data.
